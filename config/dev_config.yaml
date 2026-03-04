@@ -1,0 +1,4 @@
+image_folder: "envs/dev/input"
+output_folder: "envs/dev/output"
+score_threshold: 50
+batch_size: 5
